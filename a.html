@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clarim Diário | Blog do Homem-Aranha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Barra de Acessibilidade -->
+    <nav class="menu-acessibilidade">
+        <img src="aranha-icon.gif" alt="Ícone animado do Homem-Aranha" class="gif-acessibilidade">
+        <button id="btnModoEscuro" aria-label="Alternar entre modo clássico e modo simbionte">Modo Simbionte 🕷️</button>
+        <button id="btnAumentarFonte" aria-label="Aumentar tamanho do texto">Aumentar Fonte +</button>
+        <button id="btnDiminuirFonte" aria-label="Diminuir tamanho do texto">Diminuir Fonte -</button>
+        <button id="btnLeituraVoz" aria-label="Ouvir o texto do artigo">Ouvir Texto 🔊</button>
+    </nav>
+
+    <!-- Elementos Decorativos de Teia -->
+    <div class="teia-topo-esquerda"></div>
+    <div class="aranha-balancando">🕷️</div>
+
+    <div class="container-principal">
+
+        <!-- Cabeçalho -->
+        <header class="cabecalho-blog">
+            <div class="topo-layout">
+                <div class="espaco-logo">
+                    <img src="logo-aranha.png" alt="Logo do Homem-Aranha" class="logo-blog">
+                </div>
+                <div class="meta-blog">Edição de Nova York | O Amigão da Vizinhança</div>
+            </div>
+
+            <h1 class="titulo-blog">
+                <span class="parte-um">Diário do Aranha</span>
+                <span class="parte-dois">Crônicas de Peter Parker em Nova York</span>
+            </h1>
+           
+            <p class="subtitulo">“Com grandes poderes vêm grandes responsabilidades.”</p>
+        </header>
+
+        <!-- Conteúdo Principal + Barra Lateral -->
+        <div class="layout-blog">
+           
+            <main class="conteudo-principal">
+                <article id="textoConteudo" class="post-blog">
+                    <header class="header-post">
+                        <h2>Patrulha Noturna e o Trânsito do Queens</h2>
+                        <p class="autor"><strong>Por:</strong> Peter Parker | 📅 Publicado após a ronda noturna</p>
+                    </header>
+
+                    <div class="container-imagem-post">
+                        <img src="aranha-predio.png" alt="Homem-Aranha observando a cidade do topo de um prédio" class="imagem-post">
+                        <span class="legenda-imagem">A vista do topo do Empire State antes de mais uma patrulha</span>
+                    </div>
+
+                    <p>A maioria das pessoas encontra conforto no metrô ou em táxis amarelos presos no trânsito. Eu prefiro me balançar entre os arranha-céus de Manhattan a cem metros de altura. Há uma liberdade única em sentir o vento frio enquanto observo a cidade que nunca dorme.</p>
+ 
+                    <div class="container-imagem-post imagem-lateral">
+                        <img src="teia.gif" alt="Lançador de teias em ação" class="imagem-post">
+                        <span class="legenda-imagem">Fluido de teia recarregado</span>
+                    </div>
+
+                    <p>Ser um herói não significa buscar fama nas capas do Clarim Diário — até porque o J. Jonah Jameson nunca vai escrever um elogio. Significa estar lá quando a vizinhança precisa, seja salvando um gato na árvore ou impedindo um assalto no Brooklyn.</p>
+     
+                    <p>Se você ouvir o som característico de um disparo de teia acima da sua cabeça, pode ficar tranquilo. Enquanto houver um fio de fluido nos meus lançadores, Nova York estará protegida.</p>
+
+                    <!-- Galeria -->
+                    <section class="galeria-post">
+                        <h3>Arquivo Fotográfico do Clarim</h3>
+                        <div class="grid-galeria">
+                            <div class="item-galeria">
+                                <img src="foto1.png" alt="Homem-Aranha em ação 1" class="imagem-galeria">
+                                <span class="legenda-imagem">Foto #01 - Queens</span>
+                            </div>
+                            <div class="item-galeria">
+                                <img src="foto2.png" alt="Homem-Aranha em ação 2" class="imagem-galeria">
+                                <span class="legenda-imagem">Foto #02 - Brooklyn</span>
+                            </div>
+                            <div class="item-galeria">
+                                <img src="foto3.png" alt="Homem-Aranha em ação 3" class="imagem-galeria">
+                                <span class="legenda-imagem">Foto #03 - Manhattan</span>
+                            </div>
+                        </div>
+                    </section>
+                </article>
+            </main>
+
+            <!-- Barra Lateral -->
+            <aside class="barra-lateral">
+                <div class="widget-blog">
+                    <h3>Sobre o Autor</h3>
+                    <p>Fotógrafo freelancer, estudante de biofísica e protetor oficial do Queens nas horas vagas. Sempre atrasado para o aluguel, mas nunca para salvar o dia.</p>
+                </div>
+                <div class="widget-blog">
+                    <h3>Links da Vizinhança</h3>
+                    <ul>
+                        <li><a href="#">Mural do Clarim Diário</a></li>
+                        <li><a href="#">Fórmula do Fluido de Teia</a></li>
+                        <li><a href="#">Mapa de Ocorrências 🕸️</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+        </div>
+
+        <!-- Rodapé -->
+        <footer class="rodape">
+            <p>&copy; 2026 - Desenvolvido no Queens com foco em acessibilidade e código limpo.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
